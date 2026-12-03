@@ -1,3 +1,14 @@
-Convert between RGB and BGR color spaces (with or without alpha channel)
-![_a91678c5-5c3b-41f5-a284-3c1d47b0f0e4](https://github.com/Callitacodeitsmine/Avtar-Filter-using-Python/assets/107363591/3ef53a95-ef0d-471e-bc77-cc4be72b23e6)
-![_c416a28b-e2b8-449c-a579-117891e5d608](https://github.com/Callitacodeitsmine/Avtar-Filter-using-Python/assets/107363591/f093419f-7db9-4f96-92f0-68cde6df128d)
+# BGR-to-RGBA Webcam Viewer
+
+A Python script using **OpenCV** to capture real-time video from a webcam (or a video file), convert each BGR frame into **RGBA** (`cv2.COLOR_BGR2RGBA`), and display it in a window until exited.
+
+## Features
+- **BGR-to-RGBA Conversion:** Adds an alpha channel while swapping red and blue channels using `cv2.COLOR_BGR2RGBA`.
+- **Configurable Video Source:** Supports a webcam index (`0` by default) or a video file path via `VIDEO_SOURCE`.
+- **Clean Exit & Resource Release:** Exits when pressing `e` and releases the camera and OpenCV windows cleanly.
+
+## Prerequisites
+- **Python 3.8+**
+- **OpenCV (`opencv-python`)**:
+  ```bash
+  pip install opencv-python
